@@ -71,3 +71,9 @@ Atlas of active and historical instance001 public repositories.
 Stewardship
 https://instance001.github.io/stewardship.html
 FMI's stewardship, funding, independence and licensing stance.
+
+Other formats:
+https://instance001.github.io/semantic-site-map.html
+https://instance001.github.io/llms.txt
+https://instance001.github.io/data/site-destinations.json
+https://instance001.github.io/sitemap.xml

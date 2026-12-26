@@ -1,6 +1,8 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { execFile } from "node:child_process";
+import { promisify } from "node:util";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,6 +24,9 @@ export async function generatePublicRecord(options = {}) {
   }
 
   await fs.writeFile(outputPath, buildPublicRecordPage(data), "utf8");
+  if (outputPath === defaultOutputPath) {
+    await promisify(execFile)(process.execPath, [path.join(siteRoot, "scripts", "generate-site-destinations.mjs")]);
+  }
   return { dataPath, outputPath };
 }
 
