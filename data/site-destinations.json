@@ -1,0 +1,23 @@
+{
+  "site": "Fractal Media Infrastructure",
+  "destinations": [
+    {"title":"Fractal Media Infrastructure","url":"https://instance001.github.io/","description":"FMI's public home for its organization, research, software and media."},
+    {"title":"About FMI","url":"https://instance001.github.io/about.html","description":"FMI's mission, operating stance and public-interest model."},
+    {"title":"Australian AI Fair-Go","url":"https://instance001.github.io/ai-fair-go.html","description":"FMI's Australian AI policy position on user choice and fit-for-purpose tools."},
+    {"title":"App Support","url":"https://instance001.github.io/app-support.html","description":"Support, contact and organizational information for FMI software."},
+    {"title":"Branches","url":"https://instance001.github.io/branches.html","description":"How FMI, instance001 and Let's Rethink AI relate to one another."},
+    {"title":"Install Chatty-Art on Windows","url":"https://instance001.github.io/chatty-art-windows.html","description":"Download and installation guide for the Chatty-Art Windows portable release."},
+    {"title":"Install Chatty-EDU on Windows","url":"https://instance001.github.io/chatty-edu-windows.html","description":"Download and installation guide for the Chatty-EDU Windows portable release."},
+    {"title":"Contact","url":"https://instance001.github.io/contact.html","description":"Contact and support details for FMI and its branches."},
+    {"title":"Android App Releases","url":"https://instance001.github.io/google-play.html","description":"FMI Android apps, store listings, releases, source and privacy links."},
+    {"title":"Independent Convergence","url":"https://instance001.github.io/independent-convergence.html","description":"Examples of FMI work developed in parallel with wider industry and research."},
+    {"title":"Install with Obtainium","url":"https://instance001.github.io/obtainium.html","description":"Install and update supported FMI Android releases with Obtainium."},
+    {"title":"Chatty-mini Privacy Policy","url":"https://instance001.github.io/privacy/chatty-mini.html","description":"Privacy policy for the Chatty-mini app."},
+    {"title":"Chatty-Pet Privacy Policy","url":"https://instance001.github.io/privacy/chatty-pet.html","description":"Privacy policy for the Chatty-Pet app."},
+    {"title":"Chatty-Venture Privacy Policy","url":"https://instance001.github.io/privacy/chatty-venture.html","description":"Privacy policy for the Chatty-Venture Android app."},
+    {"title":"Projects","url":"https://instance001.github.io/projects.html","description":"Selected active FMI projects and research lanes."},
+    {"title":"Public Record","url":"https://instance001.github.io/public-record.html","description":"Dated records of FMI policy, research, software, identity and education work."},
+    {"title":"Repository Directory","url":"https://instance001.github.io/repo-directory.html","description":"Atlas of active and historical instance001 public repositories."},
+    {"title":"Stewardship","url":"https://instance001.github.io/stewardship.html","description":"FMI's stewardship, funding, independence and licensing stance."}
+  ]
+}
